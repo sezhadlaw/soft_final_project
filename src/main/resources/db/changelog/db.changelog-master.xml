@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="
+        http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.15.xsd">
+
+    <include file="changes/2025-12-26-12-00-01-create-users.xml" relativeToChangelogFile="true"/>
+    <include file="changes/2025-12-26-12-00-02-create-courses.xml" relativeToChangelogFile="true"/>
+    <include file="changes/2025-12-25-12-00-03-create-lessons.xml" relativeToChangelogFile="true"/>
+    <include file="changes/2025-12-26-12-00-004-create-enrollments.xml" relativeToChangelogFile="true"/>
+    <include file="changes/2025-12-26-12-00-05-insert-initial-users.xml" relativeToChangelogFile="true"/>
+
+</databaseChangeLog>

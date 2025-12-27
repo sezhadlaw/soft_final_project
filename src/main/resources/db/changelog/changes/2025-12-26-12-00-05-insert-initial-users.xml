@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="
+        http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.15.xsd">
+
+    <changeSet id="005-insert-users" author="serzhan">
+        <insert tableName="users">
+            <column name="email" value="serzhan@mail.com"/>
+            <column name="password" value="$2a$10$frJ0k/0nnXQbPoDoH6b2y.45RZuu7NzjSRVXoW4ltWqgp/Nm5uKb."/>
+            <column name="full_name" value="Karishal Serzhan"/>
+            <column name="role" value="ROLE_ADMIN"/>
+            <column name="active" valueBoolean="true"/>
+        </insert>
+
+        <insert tableName="users">
+            <column name="email" value="dimash@mail.com"/>
+            <column name="password" value="$2a$10$7Qe0n4FZyZz7Jv1e9FJYmuYpN4zQn5c8u7Xq8Qzv4n3s6UeEwK5qG"/>
+            <column name="full_name" value="Dimash"/>
+            <column name="role" value="ROLE_TEACHER"/>
+            <column name="active" valueBoolean="true"/>
+        </insert>
+    </changeSet>
+
+</databaseChangeLog>
